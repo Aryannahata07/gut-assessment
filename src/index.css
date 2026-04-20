@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nature-50: #f1f8f1;
+  --color-nature-100: #def0de;
+  --color-nature-200: #bee0bf;
+  --color-nature-300: #90c893;
+  --color-nature-400: #5da861;
+  --color-nature-500: #3e8c43;
+  --color-nature-600: #2d6d31;
+  --color-nature-700: #26572a;
+  --color-nature-800: #224625;
+  --color-nature-900: #1d3a20;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-gray-800 bg-nature-50 selection:bg-nature-200;
+  }
+}
+
+@utility glass-card {
+  @apply bg-white/70 backdrop-blur-md border border-white/40 shadow-sm;
+}
